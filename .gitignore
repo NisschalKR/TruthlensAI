@@ -1,0 +1,10 @@
+# Block heavy machine learning folders
+data/
+input/
+models/
+
+# Block other common large files
+*.csv
+*.xlsx
+*.h5
+*.pkl
