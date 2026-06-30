@@ -4,4 +4,5 @@ numpy
 scikit-learn
 matplotlib
 seaborn
-tensorflow-cpu==2.15.0
+plotly
+tensorflow
